@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Emilys+Candy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 /* Root typography settings */
 html{
 /*   set the following properties: 
@@ -6,25 +7,85 @@ html{
   line-height - base line height, generally should be in the range 1.5-1.8 
   color- primary text color for the site
   background-color - primary background color for the site */
-
+color: #000;
+/* Base font */
+font-family: "Open Sans"; 
+font-size: 16px;
+line-height: 1.6;
   
+}
+
+body{
+  color: #000;
+ background: var(--primary-background, #87E0A0);
+ width: 70ch;
+ margin-left: auto;
+ margin-right:auto;
 }
 
 /* General heading styles */
 h1, h2, h3, h4, h5, h6{
-  set font styles for all of your headings, for example font-weight, line-height, font-family
+  /* set font styles for all of your headings, for example font-weight, line-height, font-family */
+  
 }
 
 /* Specific element text styles */
 h1{
   /*   this is the page title */
-}
+     font-family: "Emilys Candy", serif;
+  font-weight: 700;
 
 h2{
-  
+  font-weight: 900;
 }
 
 p{
 
   margin-bottom: 1rem; /* optional but usually good to have a space between paragraphs */
+}}
+
+a{
+  color:#FF4089;
 }
+a:hover{
+  color: aquamarine;
+}
+a:visited{
+  color: aqua;
+
+}
+/* -------------  Header styles ------------------------- */
+header {
+  display: flex;
+  justify-content: space-between; /* site title left, nav right */
+  align-items: center;           /* vertical centering */
+  padding: 1rem;
+}
+
+/* Styles the site title at the top of the header */
+.site-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;   /* remove bullets */
+  margin: 0;
+  padding: 0;
+  display: flex;      /* horizontal layout for links */
+  gap: 1rem;          /* space between items */
+}
+
+nav a {
+  text-decoration: none;
+  color: 
+#333;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: 
+#0066cc; /* hover color */
+}
+
+/* ------------- END Header styles  */
